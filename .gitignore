@@ -1,0 +1,13 @@
+.build/
+*.app/
+.DS_Store
+dist/
+*.pkg
+*.dmg
+*.prife
+*.prifekey
+*.trial
+*.p12
+*.pem
+.env
+.env.*
